@@ -1,0 +1,14 @@
+Convert these 4 IELTS PDFs (Listening, Reading, Speaking, Writing) into my attached Excel template.
+
+Rules:
+1. Follow the template's Guide sheet. Don't rename sheets or columns.
+2. Keep question wording and options exactly as in the PDFs. Choose the correct Type for each question.
+3. Listening and Reading must cover all 40 question numbers. A "Choose TWO" question is one row with answer like A|C, and the next number's row is removed.
+4. Put all 3 full passages in READING Passages.
+5. Speaking: one row per question, not one row per part. Keep the Part 2 cue card in one row.
+6. For matching headings, use letters A, B, C instead of i, ii, iii.
+7. Work out the answers from the transcripts and passages, and tell me which ones you're unsure about.
+8. Save any map, diagram or chart as a separate image, and list the audio links.
+9. Name the file Equilx-Cambridge-[book]-Test-[number].xlsx.
+
+Before sending, check that no question number is missing.
