@@ -12,3 +12,8 @@ Rules:
 9. Name the file Equilx-Cambridge-[book]-Test-[number].xlsx.
 
 Before sending, check that no question number is missing.
+
+
+
+
+DATABASE_URL="postgresql://postgres:bhawanisingh321@localhost:5432/equilx_ielts?schema=public"

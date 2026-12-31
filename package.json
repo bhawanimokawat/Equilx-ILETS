@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "build": "npm --prefix equilx-backend run build && npm --prefix Equilx-frontend run build",
+    "start": "npm --prefix equilx-backend start",
+    "test:neon": "node scripts/neon-smoke.cjs"
+  },
+  "dependencies": {
+    "@neon/config": "^1.20.2",
+    "@neon/env": "^2.2.3"
+  }
+}
